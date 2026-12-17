@@ -44,7 +44,8 @@ for i in range(n):
 ~~~
 
 ## Sample Output
-Thus the program executed
+<img width="282" height="155" alt="Screenshot 2026-12-17 105830" src="https://github.com/user-attachments/assets/23a4afc8-7888-4d3b-be74-be72cb18d31e" />
 
 ## Result
+Thus the program executed
 
